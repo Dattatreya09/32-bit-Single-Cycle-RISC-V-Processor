@@ -1,6 +1,6 @@
 # Single cycle RISC-V processor
 
-This repository demonstrates the implementation of a single-cycle RISC-V processor, inspired by the documentation from the textbook, "Computer Organization and Design: RISC-V Edition". The microarchitecture implemented supports the base ISA of RV32-I, specifically the R, I S and B type instructions.
+This repository demonstrates the implementation of a single-cycle RISC-V processor, inspired by the documentation from the textbook, "Computer Organization and Design: RISC-V Edition". The microarchitecture implemented supports the base ISA of RV32-I, specifically the R, I, S and B type instructions.
 
 
 ## Microarchitecture diagram
